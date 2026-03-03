@@ -1,0 +1,673 @@
+ElementaryFlow,EFCategories,CF,CFUnit
+"(E)-1,2,3,3,3-Pentafluoroprop-1-ene",Elementary flows/Emission to air/unspecified,0.0961,kg CO2 eq/kg
+"(E)-1-Chloro-3,3,3-trifluoroprop-1-ene",Elementary flows/Emission to air/unspecified,2.0,kg CO2 eq/kg
+(Perfluorobutyl)ethylene,Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+(Perfluoroctyl)ethylene,Elementary flows/Emission to air/unspecified,0.398,kg CO2 eq/kg
+(Perfluorohexyl)ethylene,Elementary flows/Emission to air/unspecified,0.131,kg CO2 eq/kg
+"(Z)-1,1,1,4,4,4-Hexafluorobut-2-ene",Elementary flows/Emission to air/unspecified,2.0,kg CO2 eq/kg
+"(Z)-1,2,3,3,3-Pentafluoroprop-1-ene",Elementary flows/Emission to air/unspecified,0.284,kg CO2 eq/kg
+"(Z)-1,3,3,3-Tetrafluoroprop-1-ene",Elementary flows/Emission to air/unspecified,0.347,kg CO2 eq/kg
+"1,1,1,3,3,3-Hexafluoropropan-2-ol",Elementary flows/Emission to air/high population density,221.0,kg CO2 eq/kg
+"1,1,1,3,3,3-Hexafluoropropan-2-ol",Elementary flows/Emission to air/indoor,221.0,kg CO2 eq/kg
+"1,1,1,3,3,3-Hexafluoropropan-2-ol",Elementary flows/Emission to air/low population density,221.0,kg CO2 eq/kg
+"1,1,1,3,3,3-Hexafluoropropan-2-ol","Elementary flows/Emission to air/low population density, long-term",221.0,kg CO2 eq/kg
+"1,1,1,3,3,3-Hexafluoropropan-2-ol",Elementary flows/Emission to air/lower stratosphere + upper troposphere,221.0,kg CO2 eq/kg
+"1,1,1,3,3,3-Hexafluoropropan-2-ol",Elementary flows/Emission to air/unspecified,221.0,kg CO2 eq/kg
+"1,2,2-Trichloro-1,1-difluoroethane",Elementary flows/Emission to air/unspecified,72.0,kg CO2 eq/kg
+"1-Propanol, 3,3,3-trifluoro-2,2-bis(trifluoromethyl)-, HFE-7100",Elementary flows/Emission to air/high population density,509.0,kg CO2 eq/kg
+"1-Propanol, 3,3,3-trifluoro-2,2-bis(trifluoromethyl)-, HFE-7100",Elementary flows/Emission to air/low population density,509.0,kg CO2 eq/kg
+"1-Propanol, 3,3,3-trifluoro-2,2-bis(trifluoromethyl)-, HFE-7100","Elementary flows/Emission to air/low population density, long-term",509.0,kg CO2 eq/kg
+"1-Propanol, 3,3,3-trifluoro-2,2-bis(trifluoromethyl)-, HFE-7100",Elementary flows/Emission to air/lower stratosphere + upper troposphere,509.0,kg CO2 eq/kg
+"1-Propanol, 3,3,3-trifluoro-2,2-bis(trifluoromethyl)-, HFE-7100",Elementary flows/Emission to air/unspecified,509.0,kg CO2 eq/kg
+"1-Propanol, i-3,3,3-trifluoro-2,2-bis(trifluoromethyl)-, i-HFE-7100",Elementary flows/Emission to air/unspecified,492.0,kg CO2 eq/kg
+"1-Propanol, n-3,3,3-trifluoro-2,2-bis(trifluoromethyl)-, n-HFE-7100",Elementary flows/Emission to air/unspecified,587.0,kg CO2 eq/kg
+"1-Undecanol, 3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-nonadecafluoro-",Elementary flows/Emission to air/unspecified,0.113,kg CO2 eq/kg
+"2,3,3,3-Tetrafluoropropene",Elementary flows/Emission to air/unspecified,0.429,kg CO2 eq/kg
+"Acetate, 1,1-difluoroethyl 2,2,2-trifluoro-",Elementary flows/Emission to air/unspecified,38.0,kg CO2 eq/kg
+"Acetate, 2,2,2-trifluoroethyl 2,2,2-trifluoro-",Elementary flows/Emission to air/unspecified,8.0,kg CO2 eq/kg
+"Acetate, difluoromethyl 2,2,2-trifluoro-",Elementary flows/Emission to air/unspecified,33.0,kg CO2 eq/kg
+"Acetate, methyl 2,2,2-trifluoro-",Elementary flows/Emission to air/unspecified,64.0,kg CO2 eq/kg
+"Acetate, methyl 2,2-difluoro-",Elementary flows/Emission to air/unspecified,4.0,kg CO2 eq/kg
+"Acetate, perfluorobutyl-",Elementary flows/Emission to air/unspecified,2.0,kg CO2 eq/kg
+"Acetate, perfluoroethyl-",Elementary flows/Emission to air/unspecified,3.0,kg CO2 eq/kg
+"Acetate, perfluoropropyl-",Elementary flows/Emission to air/unspecified,2.0,kg CO2 eq/kg
+"Butane, 1,1,1,2,2,3,3,4,4-nonafluoro-, HFC-329p",Elementary flows/Emission to air/unspecified,2740.0,kg CO2 eq/kg
+"Butane, 1,1,1,3,3-pentafluoro-, HFC-365mfc",Elementary flows/Emission to air/high population density,966.0,kg CO2 eq/kg
+"Butane, 1,1,1,3,3-pentafluoro-, HFC-365mfc",Elementary flows/Emission to air/low population density,966.0,kg CO2 eq/kg
+"Butane, 1,1,1,3,3-pentafluoro-, HFC-365mfc","Elementary flows/Emission to air/low population density, long-term",966.0,kg CO2 eq/kg
+"Butane, 1,1,1,3,3-pentafluoro-, HFC-365mfc",Elementary flows/Emission to air/lower stratosphere + upper troposphere,966.0,kg CO2 eq/kg
+"Butane, 1,1,1,3,3-pentafluoro-, HFC-365mfc",Elementary flows/Emission to air/unspecified,966.0,kg CO2 eq/kg
+"Butane, perfluoro-",Elementary flows/Emission to air/high population density,10200.0,kg CO2 eq/kg
+"Butane, perfluoro-",Elementary flows/Emission to air/low population density,10200.0,kg CO2 eq/kg
+"Butane, perfluoro-","Elementary flows/Emission to air/low population density, long-term",10200.0,kg CO2 eq/kg
+"Butane, perfluoro-",Elementary flows/Emission to air/lower stratosphere + upper troposphere,10200.0,kg CO2 eq/kg
+"Butane, perfluoro-",Elementary flows/Emission to air/unspecified,10200.0,kg CO2 eq/kg
+"Butane, perfluorocyclo-, PFC-318",Elementary flows/Emission to air/high population density,10600.0,kg CO2 eq/kg
+"Butane, perfluorocyclo-, PFC-318",Elementary flows/Emission to air/low population density,10600.0,kg CO2 eq/kg
+"Butane, perfluorocyclo-, PFC-318","Elementary flows/Emission to air/low population density, long-term",10600.0,kg CO2 eq/kg
+"Butane, perfluorocyclo-, PFC-318",Elementary flows/Emission to air/lower stratosphere + upper troposphere,10600.0,kg CO2 eq/kg
+"Butane, perfluorocyclo-, PFC-318",Elementary flows/Emission to air/unspecified,10600.0,kg CO2 eq/kg
+"Butanol, 2,2,3,3,4,4,4-heptafluoro-",Elementary flows/Emission to air/unspecified,41.0,kg CO2 eq/kg
+"Butanol, 2,2,3,3,4,4,4-heptafluoro-1-",Elementary flows/Emission to air/unspecified,20.0,kg CO2 eq/kg
+"Butanol, 2,2,3,4,4,4-hexafluoro-1-",Elementary flows/Emission to air/unspecified,21.0,kg CO2 eq/kg
+Carbon dioxide,Elementary flows/Emission to air/high population density,1.0,kg CO2 eq/kg
+Carbon dioxide,Elementary flows/Emission to air/low population density,1.0,kg CO2 eq/kg
+Carbon dioxide,"Elementary flows/Emission to air/low population density, long-term",1.0,kg CO2 eq/kg
+Carbon dioxide,Elementary flows/Emission to air/lower stratosphere + upper troposphere,1.0,kg CO2 eq/kg
+Carbon dioxide,Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+Carbon dioxide,Elementary flows/Resource/unspecified,0.0,kg CO2 eq/kg
+"Carbon dioxide, biogenic",Elementary flows/Emission to air/high population density,0.0,kg CO2 eq/kg
+"Carbon dioxide, biogenic",Elementary flows/Emission to air/low population density,0.0,kg CO2 eq/kg
+"Carbon dioxide, biogenic","Elementary flows/Emission to air/low population density, long-term",0.0,kg CO2 eq/kg
+"Carbon dioxide, biogenic",Elementary flows/Emission to air/lower stratosphere + upper troposphere,0.0,kg CO2 eq/kg
+"Carbon dioxide, biogenic",Elementary flows/Emission to air/unspecified,0.0,kg CO2 eq/kg
+"Carbon dioxide, fossil",Elementary flows/Emission to air/high population density,1.0,kg CO2 eq/kg
+"Carbon dioxide, fossil",Elementary flows/Emission to air/low population density,1.0,kg CO2 eq/kg
+"Carbon dioxide, fossil","Elementary flows/Emission to air/low population density, long-term",1.0,kg CO2 eq/kg
+"Carbon dioxide, fossil",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1.0,kg CO2 eq/kg
+"Carbon dioxide, fossil",Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+"Carbon dioxide, from soil or biomass stock",Elementary flows/Emission to air/indoor,1.0,kg CO2 eq/kg
+"Carbon dioxide, in air",Elementary flows/Resource/in air,0.0,kg CO2 eq/kg
+"Carbon dioxide, land transformation",Elementary flows/Emission to air/high population density,1.0,kg CO2 eq/kg
+"Carbon dioxide, land transformation",Elementary flows/Emission to air/low population density,1.0,kg CO2 eq/kg
+"Carbon dioxide, land transformation",Elementary flows/Emission to air/low population density,1.0,kg CO2 eq/kg
+"Carbon dioxide, land transformation","Elementary flows/Emission to air/low population density, long-term",1.0,kg CO2 eq/kg
+"Carbon dioxide, land transformation",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1.0,kg CO2 eq/kg
+"Carbon dioxide, land transformation",Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+"Carbon dioxide, to soil or biomass stock",Elementary flows/Emission to soil/agricultural,-1.0,kg CO2 eq/kg
+"Carbon dioxide, to soil or biomass stock",Elementary flows/Emission to soil/forestry,-1.0,kg CO2 eq/kg
+"Carbon dioxide, to soil or biomass stock",Elementary flows/Emission to soil/industrial,-1.0,kg CO2 eq/kg
+"Carbon dioxide, to soil or biomass stock",Elementary flows/Emission to soil/unspecified,-1.0,kg CO2 eq/kg
+Carbon monoxide,Elementary flows/Emission to air/high population density,1.57,kg CO2 eq/kg
+Carbon monoxide,Elementary flows/Emission to air/low population density,1.57,kg CO2 eq/kg
+Carbon monoxide,"Elementary flows/Emission to air/low population density, long-term",1.57,kg CO2 eq/kg
+Carbon monoxide,Elementary flows/Emission to air/lower stratosphere + upper troposphere,1.57,kg CO2 eq/kg
+Carbon monoxide,Elementary flows/Emission to air/unspecified,1.57,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/high population density,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/high population density,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/high population density,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/high population density,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/low population density,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/low population density,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/low population density,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/low population density,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic","Elementary flows/Emission to air/low population density, long-term",0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/lower stratosphere + upper troposphere,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/unspecified,0.0,kg CO2 eq/kg
+"Carbon monoxide, biogenic",Elementary flows/Emission to air/unspecified,0.0,kg CO2 eq/kg
+"Carbon monoxide, fossil",Elementary flows/Emission to air/high population density,1.57,kg CO2 eq/kg
+"Carbon monoxide, fossil",Elementary flows/Emission to air/low population density,1.57,kg CO2 eq/kg
+"Carbon monoxide, fossil","Elementary flows/Emission to air/low population density, long-term",1.57,kg CO2 eq/kg
+"Carbon monoxide, fossil",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1.57,kg CO2 eq/kg
+"Carbon monoxide, fossil",Elementary flows/Emission to air/unspecified,1.57,kg CO2 eq/kg
+"Carbon monoxide, from soil or biomass stock",Elementary flows/Emission to air/indoor,1.57,kg CO2 eq/kg
+"Carbon monoxide, from soil or biomass stock",Elementary flows/Emission to air/indoor,1.57,kg CO2 eq/kg
+"Carbon monoxide, from soil or biomass stock",Elementary flows/Emission to air/low population density,1.57,kg CO2 eq/kg
+"Carbon monoxide, land transformation",Elementary flows/Emission to air/high population density,1.57,kg CO2 eq/kg
+"Carbon monoxide, land transformation",Elementary flows/Emission to air/indoor,1.57,kg CO2 eq/kg
+"Carbon monoxide, land transformation","Elementary flows/Emission to air/low population density, long-term",1.57,kg CO2 eq/kg
+"Carbon monoxide, land transformation",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1.57,kg CO2 eq/kg
+"Carbon monoxide, land transformation",Elementary flows/Emission to air/unspecified,1.57,kg CO2 eq/kg
+Chloroform,Elementary flows/Emission to air/high population density,20.0,kg CO2 eq/kg
+Chloroform,Elementary flows/Emission to air/indoor,20.0,kg CO2 eq/kg
+Chloroform,Elementary flows/Emission to air/low population density,20.0,kg CO2 eq/kg
+Chloroform,"Elementary flows/Emission to air/low population density, long-term",20.0,kg CO2 eq/kg
+Chloroform,Elementary flows/Emission to air/lower stratosphere + upper troposphere,20.0,kg CO2 eq/kg
+Chloroform,Elementary flows/Emission to air/unspecified,20.0,kg CO2 eq/kg
+Cis-perfluorodecalin,Elementary flows/Emission to air/unspecified,8030.0,kg CO2 eq/kg
+"Decane, 1,1,...,15,15-eicosafluoro-2,5,8,11,14-Pentaoxapenta-",Elementary flows/Emission to air/unspecified,4240.0,kg CO2 eq/kg
+"Decane, 1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexadecafluoro-2,5,8,11-tetraoxado-",Elementary flows/Emission to air/unspecified,5250.0,kg CO2 eq/kg
+"Decane, 1,1,3,3,5,5,7,7,8,8,10,10-dodecafluoro-2,4,6,9-tetraoxa-",Elementary flows/Emission to air/unspecified,4630.0,kg CO2 eq/kg
+"Decane, 1,1,3,3,5,5,7,7,9,9-decafluoro-2,4,6,8-tetraoxanonane-",Elementary flows/Emission to air/unspecified,8580.0,kg CO2 eq/kg
+Dinitrogen monoxide,Elementary flows/Emission to air/high population density,298.0,kg CO2 eq/kg
+Dinitrogen monoxide,Elementary flows/Emission to air/low population density,298.0,kg CO2 eq/kg
+Dinitrogen monoxide,"Elementary flows/Emission to air/low population density, long-term",298.0,kg CO2 eq/kg
+Dinitrogen monoxide,Elementary flows/Emission to air/lower stratosphere + upper troposphere,298.0,kg CO2 eq/kg
+Dinitrogen monoxide,Elementary flows/Emission to air/unspecified,298.0,kg CO2 eq/kg
+EPTE-furan,Elementary flows/Emission to air/unspecified,68.0,kg CO2 eq/kg
+"Ethane, 1,1'-oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoro-",Elementary flows/Emission to air/unspecified,5740.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-, HFC-134a",Elementary flows/Emission to air/high population density,1550.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-, HFC-134a",Elementary flows/Emission to air/indoor,1550.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-, HFC-134a",Elementary flows/Emission to air/low population density,1550.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-, HFC-134a","Elementary flows/Emission to air/low population density, long-term",1550.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-, HFC-134a",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1550.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-, HFC-134a",Elementary flows/Emission to air/unspecified,1550.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-2-bromo-, Halon 2401",Elementary flows/Emission to air/high population density,223.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-2-bromo-, Halon 2401",Elementary flows/Emission to air/low population density,223.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-2-bromo-, Halon 2401","Elementary flows/Emission to air/low population density, long-term",223.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-2-bromo-, Halon 2401",Elementary flows/Emission to air/lower stratosphere + upper troposphere,223.0,kg CO2 eq/kg
+"Ethane, 1,1,1,2-tetrafluoro-2-bromo-, Halon 2401",Elementary flows/Emission to air/unspecified,223.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trichloro-, HCFC-140",Elementary flows/Emission to air/high population density,193.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trichloro-, HCFC-140",Elementary flows/Emission to air/indoor,193.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trichloro-, HCFC-140",Elementary flows/Emission to air/low population density,193.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trichloro-, HCFC-140","Elementary flows/Emission to air/low population density, long-term",193.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trichloro-, HCFC-140",Elementary flows/Emission to air/lower stratosphere + upper troposphere,193.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trichloro-, HCFC-140",Elementary flows/Emission to air/unspecified,193.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trifluoro-, HFC-143a",Elementary flows/Emission to air/high population density,5510.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trifluoro-, HFC-143a",Elementary flows/Emission to air/low population density,5510.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trifluoro-, HFC-143a","Elementary flows/Emission to air/low population density, long-term",5510.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trifluoro-, HFC-143a",Elementary flows/Emission to air/lower stratosphere + upper troposphere,5510.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trifluoro-, HFC-143a",Elementary flows/Emission to air/unspecified,5510.0,kg CO2 eq/kg
+"Ethane, 1,1,1-trifluoro-2-bromo-",Elementary flows/Emission to air/unspecified,210.0,kg CO2 eq/kg
+"Ethane, 1,1,2,2-tetrafluoro-, HFC-134",Elementary flows/Emission to air/high population density,1340.0,kg CO2 eq/kg
+"Ethane, 1,1,2,2-tetrafluoro-, HFC-134",Elementary flows/Emission to air/low population density,1340.0,kg CO2 eq/kg
+"Ethane, 1,1,2,2-tetrafluoro-, HFC-134","Elementary flows/Emission to air/low population density, long-term",1340.0,kg CO2 eq/kg
+"Ethane, 1,1,2,2-tetrafluoro-, HFC-134",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1340.0,kg CO2 eq/kg
+"Ethane, 1,1,2,2-tetrafluoro-, HFC-134",Elementary flows/Emission to air/unspecified,1340.0,kg CO2 eq/kg
+"Ethane, 1,1,2,2-tetrafluoro-1-(fluoromethoxy)-",Elementary flows/Emission to air/unspecified,1050.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trichloro-1,2,2-trifluoro-, CFC-113",Elementary flows/Emission to air/high population density,6590.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trichloro-1,2,2-trifluoro-, CFC-113",Elementary flows/Emission to air/indoor,6590.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trichloro-1,2,2-trifluoro-, CFC-113",Elementary flows/Emission to air/low population density,6590.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trichloro-1,2,2-trifluoro-, CFC-113","Elementary flows/Emission to air/low population density, long-term",6590.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trichloro-1,2,2-trifluoro-, CFC-113",Elementary flows/Emission to air/lower stratosphere + upper troposphere,6590.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trichloro-1,2,2-trifluoro-, CFC-113",Elementary flows/Emission to air/unspecified,6590.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trichloro-1,2-difluoro-, HCFC-122a",Elementary flows/Emission to air/unspecified,312.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trifluoro-, HFC-143",Elementary flows/Emission to air/high population density,397.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trifluoro-, HFC-143",Elementary flows/Emission to air/low population density,397.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trifluoro-, HFC-143","Elementary flows/Emission to air/low population density, long-term",397.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trifluoro-, HFC-143",Elementary flows/Emission to air/lower stratosphere + upper troposphere,397.0,kg CO2 eq/kg
+"Ethane, 1,1,2-trifluoro-, HFC-143",Elementary flows/Emission to air/unspecified,397.0,kg CO2 eq/kg
+"Ethane, 1,1-dichloro-1,2-difluoro-, HCFC-132c",Elementary flows/Emission to air/unspecified,409.0,kg CO2 eq/kg
+"Ethane, 1,1-dichloro-1-fluoro-, HCFC-141b",Elementary flows/Emission to air/high population density,938.0,kg CO2 eq/kg
+"Ethane, 1,1-dichloro-1-fluoro-, HCFC-141b",Elementary flows/Emission to air/indoor,938.0,kg CO2 eq/kg
+"Ethane, 1,1-dichloro-1-fluoro-, HCFC-141b",Elementary flows/Emission to air/low population density,938.0,kg CO2 eq/kg
+"Ethane, 1,1-dichloro-1-fluoro-, HCFC-141b","Elementary flows/Emission to air/low population density, long-term",938.0,kg CO2 eq/kg
+"Ethane, 1,1-dichloro-1-fluoro-, HCFC-141b",Elementary flows/Emission to air/lower stratosphere + upper troposphere,938.0,kg CO2 eq/kg
+"Ethane, 1,1-dichloro-1-fluoro-, HCFC-141b",Elementary flows/Emission to air/unspecified,938.0,kg CO2 eq/kg
+"Ethane, 1,1-difluoro-, HFC-152a",Elementary flows/Emission to air/high population density,167.0,kg CO2 eq/kg
+"Ethane, 1,1-difluoro-, HFC-152a",Elementary flows/Emission to air/low population density,167.0,kg CO2 eq/kg
+"Ethane, 1,1-difluoro-, HFC-152a","Elementary flows/Emission to air/low population density, long-term",167.0,kg CO2 eq/kg
+"Ethane, 1,1-difluoro-, HFC-152a",Elementary flows/Emission to air/lower stratosphere + upper troposphere,167.0,kg CO2 eq/kg
+"Ethane, 1,1-difluoro-, HFC-152a",Elementary flows/Emission to air/unspecified,167.0,kg CO2 eq/kg
+"Ethane, 1,2-dibromotetrafluoro-, Halon 2402",Elementary flows/Emission to air/high population density,1730.0,kg CO2 eq/kg
+"Ethane, 1,2-dibromotetrafluoro-, Halon 2402",Elementary flows/Emission to air/low population density,1730.0,kg CO2 eq/kg
+"Ethane, 1,2-dibromotetrafluoro-, Halon 2402","Elementary flows/Emission to air/low population density, long-term",1730.0,kg CO2 eq/kg
+"Ethane, 1,2-dibromotetrafluoro-, Halon 2402",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1730.0,kg CO2 eq/kg
+"Ethane, 1,2-dibromotetrafluoro-, Halon 2402",Elementary flows/Emission to air/unspecified,1730.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-",Elementary flows/Emission to air/high population density,1.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-",Elementary flows/Emission to air/indoor,1.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-",Elementary flows/Emission to air/low population density,1.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-","Elementary flows/Emission to air/low population density, long-term",1.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-",Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-1,1,2,2-tetrafluoro-, CFC-114",Elementary flows/Emission to air/high population density,9620.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-1,1,2,2-tetrafluoro-, CFC-114",Elementary flows/Emission to air/low population density,9620.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-1,1,2,2-tetrafluoro-, CFC-114","Elementary flows/Emission to air/low population density, long-term",9620.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-1,1,2,2-tetrafluoro-, CFC-114",Elementary flows/Emission to air/lower stratosphere + upper troposphere,9620.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-1,1,2,2-tetrafluoro-, CFC-114",Elementary flows/Emission to air/unspecified,9620.0,kg CO2 eq/kg
+"Ethane, 1,2-dichloro-1,1,2-trifluoro-, HCFC-123",Elementary flows/Emission to air/unspecified,447.0,kg CO2 eq/kg
+"Ethane, 1,2-difluoro-, HFC-152",Elementary flows/Emission to air/high population density,20.0,kg CO2 eq/kg
+"Ethane, 1,2-difluoro-, HFC-152",Elementary flows/Emission to air/low population density,20.0,kg CO2 eq/kg
+"Ethane, 1,2-difluoro-, HFC-152","Elementary flows/Emission to air/low population density, long-term",20.0,kg CO2 eq/kg
+"Ethane, 1,2-difluoro-, HFC-152",Elementary flows/Emission to air/lower stratosphere + upper troposphere,20.0,kg CO2 eq/kg
+"Ethane, 1,2-difluoro-, HFC-152",Elementary flows/Emission to air/unspecified,20.0,kg CO2 eq/kg
+"Ethane, 1-(difluoromethoxy)-1,1,2,2-tetrafluoro-",Elementary flows/Emission to air/unspecified,4990.0,kg CO2 eq/kg
+"Ethane, 1-chloro-1,1-difluoro-, HCFC-142b",Elementary flows/Emission to air/high population density,2350.0,kg CO2 eq/kg
+"Ethane, 1-chloro-1,1-difluoro-, HCFC-142b",Elementary flows/Emission to air/low population density,2350.0,kg CO2 eq/kg
+"Ethane, 1-chloro-1,1-difluoro-, HCFC-142b","Elementary flows/Emission to air/low population density, long-term",2350.0,kg CO2 eq/kg
+"Ethane, 1-chloro-1,1-difluoro-, HCFC-142b",Elementary flows/Emission to air/lower stratosphere + upper troposphere,2350.0,kg CO2 eq/kg
+"Ethane, 1-chloro-1,1-difluoro-, HCFC-142b",Elementary flows/Emission to air/unspecified,2350.0,kg CO2 eq/kg
+"Ethane, 1-chloro-2,2,2-trifluoro-(difluoromethoxy)-, HCFE-235da2",Elementary flows/Emission to air/high population density,595.0,kg CO2 eq/kg
+"Ethane, 1-chloro-2,2,2-trifluoro-(difluoromethoxy)-, HCFE-235da2",Elementary flows/Emission to air/indoor,595.0,kg CO2 eq/kg
+"Ethane, 1-chloro-2,2,2-trifluoro-(difluoromethoxy)-, HCFE-235da2",Elementary flows/Emission to air/low population density,595.0,kg CO2 eq/kg
+"Ethane, 1-chloro-2,2,2-trifluoro-(difluoromethoxy)-, HCFE-235da2","Elementary flows/Emission to air/low population density, long-term",595.0,kg CO2 eq/kg
+"Ethane, 1-chloro-2,2,2-trifluoro-(difluoromethoxy)-, HCFE-235da2",Elementary flows/Emission to air/lower stratosphere + upper troposphere,595.0,kg CO2 eq/kg
+"Ethane, 1-chloro-2,2,2-trifluoro-(difluoromethoxy)-, HCFE-235da2",Elementary flows/Emission to air/unspecified,595.0,kg CO2 eq/kg
+"Ethane, 1-ethoxy-1,1,2,2,2-pentafluoro-",Elementary flows/Emission to air/unspecified,71.0,kg CO2 eq/kg
+"Ethane, 2,2-dichloro-1,1,1-trifluoro-, HCFC-123",Elementary flows/Emission to air/high population density,96.0,kg CO2 eq/kg
+"Ethane, 2,2-dichloro-1,1,1-trifluoro-, HCFC-123",Elementary flows/Emission to air/indoor,96.0,kg CO2 eq/kg
+"Ethane, 2,2-dichloro-1,1,1-trifluoro-, HCFC-123",Elementary flows/Emission to air/low population density,96.0,kg CO2 eq/kg
+"Ethane, 2,2-dichloro-1,1,1-trifluoro-, HCFC-123","Elementary flows/Emission to air/low population density, long-term",96.0,kg CO2 eq/kg
+"Ethane, 2,2-dichloro-1,1,1-trifluoro-, HCFC-123",Elementary flows/Emission to air/lower stratosphere + upper troposphere,96.0,kg CO2 eq/kg
+"Ethane, 2,2-dichloro-1,1,1-trifluoro-, HCFC-123",Elementary flows/Emission to air/unspecified,96.0,kg CO2 eq/kg
+"Ethane, 2-chloro-1,1,1,2-tetrafluoro-, HCFC-124",Elementary flows/Emission to air/high population density,635.0,kg CO2 eq/kg
+"Ethane, 2-chloro-1,1,1,2-tetrafluoro-, HCFC-124",Elementary flows/Emission to air/indoor,635.0,kg CO2 eq/kg
+"Ethane, 2-chloro-1,1,1,2-tetrafluoro-, HCFC-124",Elementary flows/Emission to air/low population density,635.0,kg CO2 eq/kg
+"Ethane, 2-chloro-1,1,1,2-tetrafluoro-, HCFC-124","Elementary flows/Emission to air/low population density, long-term",635.0,kg CO2 eq/kg
+"Ethane, 2-chloro-1,1,1,2-tetrafluoro-, HCFC-124",Elementary flows/Emission to air/lower stratosphere + upper troposphere,635.0,kg CO2 eq/kg
+"Ethane, 2-chloro-1,1,1,2-tetrafluoro-, HCFC-124",Elementary flows/Emission to air/unspecified,635.0,kg CO2 eq/kg
+"Ethane, 2-chloro-1,1,2-trifluoro-1-methoxy-",Elementary flows/Emission to air/unspecified,149.0,kg CO2 eq/kg
+"Ethane, chloropentafluoro-, CFC-115",Elementary flows/Emission to air/high population density,8520.0,kg CO2 eq/kg
+"Ethane, chloropentafluoro-, CFC-115",Elementary flows/Emission to air/low population density,8520.0,kg CO2 eq/kg
+"Ethane, chloropentafluoro-, CFC-115","Elementary flows/Emission to air/low population density, long-term",8520.0,kg CO2 eq/kg
+"Ethane, chloropentafluoro-, CFC-115",Elementary flows/Emission to air/lower stratosphere + upper troposphere,8520.0,kg CO2 eq/kg
+"Ethane, chloropentafluoro-, CFC-115",Elementary flows/Emission to air/unspecified,8520.0,kg CO2 eq/kg
+"Ethane, fluoro-, HFC-161",Elementary flows/Emission to air/high population density,4.0,kg CO2 eq/kg
+"Ethane, fluoro-, HFC-161",Elementary flows/Emission to air/low population density,4.0,kg CO2 eq/kg
+"Ethane, fluoro-, HFC-161","Elementary flows/Emission to air/low population density, long-term",4.0,kg CO2 eq/kg
+"Ethane, fluoro-, HFC-161",Elementary flows/Emission to air/lower stratosphere + upper troposphere,4.0,kg CO2 eq/kg
+"Ethane, fluoro-, HFC-161",Elementary flows/Emission to air/unspecified,4.0,kg CO2 eq/kg
+"Ethane, hexafluoro-, HFC-116",Elementary flows/Emission to air/high population density,12300.0,kg CO2 eq/kg
+"Ethane, hexafluoro-, HFC-116",Elementary flows/Emission to air/low population density,12300.0,kg CO2 eq/kg
+"Ethane, hexafluoro-, HFC-116","Elementary flows/Emission to air/low population density, long-term",12300.0,kg CO2 eq/kg
+"Ethane, hexafluoro-, HFC-116",Elementary flows/Emission to air/lower stratosphere + upper troposphere,12300.0,kg CO2 eq/kg
+"Ethane, hexafluoro-, HFC-116",Elementary flows/Emission to air/unspecified,12300.0,kg CO2 eq/kg
+"Ethane, pentafluoro-, HFC-125",Elementary flows/Emission to air/high population density,3690.0,kg CO2 eq/kg
+"Ethane, pentafluoro-, HFC-125",Elementary flows/Emission to air/low population density,3690.0,kg CO2 eq/kg
+"Ethane, pentafluoro-, HFC-125","Elementary flows/Emission to air/low population density, long-term",3690.0,kg CO2 eq/kg
+"Ethane, pentafluoro-, HFC-125",Elementary flows/Emission to air/lower stratosphere + upper troposphere,3690.0,kg CO2 eq/kg
+"Ethane, pentafluoro-, HFC-125",Elementary flows/Emission to air/unspecified,3690.0,kg CO2 eq/kg
+"Ethanol, 2,2,2-trifluoro-",Elementary flows/Emission to air/high population density,24.0,kg CO2 eq/kg
+"Ethanol, 2,2,2-trifluoro-",Elementary flows/Emission to air/indoor,24.0,kg CO2 eq/kg
+"Ethanol, 2,2,2-trifluoro-",Elementary flows/Emission to air/low population density,24.0,kg CO2 eq/kg
+"Ethanol, 2,2,2-trifluoro-","Elementary flows/Emission to air/low population density, long-term",24.0,kg CO2 eq/kg
+"Ethanol, 2,2,2-trifluoro-",Elementary flows/Emission to air/lower stratosphere + upper troposphere,24.0,kg CO2 eq/kg
+"Ethanol, 2,2,2-trifluoro-",Elementary flows/Emission to air/unspecified,24.0,kg CO2 eq/kg
+"Ethanol, 2,2-difluoro-",Elementary flows/Emission to air/unspecified,4.0,kg CO2 eq/kg
+"Ethanol, 2-fluoro-",Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+"Ethene, 1,1,2-trifluoro-2-(trifluoromethoxy)-",Elementary flows/Emission to air/unspecified,0.255,kg CO2 eq/kg
+"Ethene, 1,1-difluoro-, HFC-1132a",Elementary flows/Emission to air/high population density,0.0516,kg CO2 eq/kg
+"Ethene, 1,1-difluoro-, HFC-1132a",Elementary flows/Emission to air/indoor,0.0516,kg CO2 eq/kg
+"Ethene, 1,1-difluoro-, HFC-1132a",Elementary flows/Emission to air/low population density,0.0516,kg CO2 eq/kg
+"Ethene, 1,1-difluoro-, HFC-1132a","Elementary flows/Emission to air/low population density, long-term",0.0516,kg CO2 eq/kg
+"Ethene, 1,1-difluoro-, HFC-1132a",Elementary flows/Emission to air/lower stratosphere + upper troposphere,0.0516,kg CO2 eq/kg
+"Ethene, 1,1-difluoro-, HFC-1132a",Elementary flows/Emission to air/unspecified,0.0516,kg CO2 eq/kg
+"Ether, 1,1,1-trifluoromethyl methyl-, HFE-143a",Elementary flows/Emission to air/high population density,632.0,kg CO2 eq/kg
+"Ether, 1,1,1-trifluoromethyl methyl-, HFE-143a",Elementary flows/Emission to air/low population density,632.0,kg CO2 eq/kg
+"Ether, 1,1,1-trifluoromethyl methyl-, HFE-143a","Elementary flows/Emission to air/low population density, long-term",632.0,kg CO2 eq/kg
+"Ether, 1,1,1-trifluoromethyl methyl-, HFE-143a",Elementary flows/Emission to air/lower stratosphere + upper troposphere,632.0,kg CO2 eq/kg
+"Ether, 1,1,1-trifluoromethyl methyl-, HFE-143a",Elementary flows/Emission to air/unspecified,632.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347mcc3",Elementary flows/Emission to air/high population density,641.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347mcc3",Elementary flows/Emission to air/low population density,641.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347mcc3","Elementary flows/Emission to air/low population density, long-term",641.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347mcc3",Elementary flows/Emission to air/lower stratosphere + upper troposphere,641.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347mcc3",Elementary flows/Emission to air/unspecified,641.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347mcf2",Elementary flows/Emission to air/high population density,1030.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347mcf2",Elementary flows/Emission to air/low population density,1030.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347mcf2","Elementary flows/Emission to air/low population density, long-term",1030.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347mcf2",Elementary flows/Emission to air/unspecified,1030.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl 2,2,2-trifluoroethyl-, HFE-347pcf2",Elementary flows/Emission to air/indoor,1070.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl methyl-, HFE-254cb2",Elementary flows/Emission to air/high population density,365.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl methyl-, HFE-254cb2",Elementary flows/Emission to air/low population density,365.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl methyl-, HFE-254cb2","Elementary flows/Emission to air/low population density, long-term",365.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl methyl-, HFE-254cb2",Elementary flows/Emission to air/lower stratosphere + upper troposphere,365.0,kg CO2 eq/kg
+"Ether, 1,1,2,2-Tetrafluoroethyl methyl-, HFE-254cb2",Elementary flows/Emission to air/unspecified,365.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356mec3",Elementary flows/Emission to air/high population density,468.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356mec3",Elementary flows/Emission to air/low population density,468.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356mec3","Elementary flows/Emission to air/low population density, long-term",468.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356mec3",Elementary flows/Emission to air/unspecified,468.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcc3",Elementary flows/Emission to air/high population density,500.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcc3",Elementary flows/Emission to air/low population density,500.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcc3","Elementary flows/Emission to air/low population density, long-term",500.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcc3",Elementary flows/Emission to air/unspecified,500.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcf2",Elementary flows/Emission to air/high population density,867.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcf2",Elementary flows/Emission to air/low population density,867.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcf2","Elementary flows/Emission to air/low population density, long-term",867.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcf2",Elementary flows/Emission to air/unspecified,867.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcf3",Elementary flows/Emission to air/high population density,540.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcf3",Elementary flows/Emission to air/low population density,540.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcf3","Elementary flows/Emission to air/low population density, long-term",540.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcf3",Elementary flows/Emission to air/lower stratosphere + upper troposphere,540.0,kg CO2 eq/kg
+"Ether, 1,1,2,3,3,3-Hexafluoropropyl methyl-, HFE-356pcf3",Elementary flows/Emission to air/unspecified,540.0,kg CO2 eq/kg
+"Ether, 1,2,2-trifluoroethyl trifluoromethyl-, HFE-236ea2",Elementary flows/Emission to air/high population density,1490.0,kg CO2 eq/kg
+"Ether, 1,2,2-trifluoroethyl trifluoromethyl-, HFE-236ea2",Elementary flows/Emission to air/low population density,1490.0,kg CO2 eq/kg
+"Ether, 1,2,2-trifluoroethyl trifluoromethyl-, HFE-236ea2","Elementary flows/Emission to air/low population density, long-term",1490.0,kg CO2 eq/kg
+"Ether, 1,2,2-trifluoroethyl trifluoromethyl-, HFE-236ea2",Elementary flows/Emission to air/unspecified,1490.0,kg CO2 eq/kg
+"Ether, 1,2,2-trifluoroethyl trifluoromethyl-, HFE-236fa",Elementary flows/Emission to air/high population density,1180.0,kg CO2 eq/kg
+"Ether, 1,2,2-trifluoroethyl trifluoromethyl-, HFE-236fa",Elementary flows/Emission to air/low population density,1180.0,kg CO2 eq/kg
+"Ether, 1,2,2-trifluoroethyl trifluoromethyl-, HFE-236fa","Elementary flows/Emission to air/low population density, long-term",1180.0,kg CO2 eq/kg
+"Ether, 1,2,2-trifluoroethyl trifluoromethyl-, HFE-236fa",Elementary flows/Emission to air/unspecified,1180.0,kg CO2 eq/kg
+"Ether, 2,2,3,3,3-Pentafluoropropyl methyl-, HFE-365mcf3",Elementary flows/Emission to air/high population density,1.0,kg CO2 eq/kg
+"Ether, 2,2,3,3,3-Pentafluoropropyl methyl-, HFE-365mcf3",Elementary flows/Emission to air/low population density,1.0,kg CO2 eq/kg
+"Ether, 2,2,3,3,3-Pentafluoropropyl methyl-, HFE-365mcf3","Elementary flows/Emission to air/low population density, long-term",1.0,kg CO2 eq/kg
+"Ether, 2,2,3,3,3-Pentafluoropropyl methyl-, HFE-365mcf3",Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+"Ether, 2-chloro-1,1,2-trifluoroethyl difluoromethyl-, HCFE-235ca2 (enflurane)",Elementary flows/Emission to air/high population density,705.0,kg CO2 eq/kg
+"Ether, 2-chloro-1,1,2-trifluoroethyl difluoromethyl-, HCFE-235ca2 (enflurane)",Elementary flows/Emission to air/indoor,705.0,kg CO2 eq/kg
+"Ether, 2-chloro-1,1,2-trifluoroethyl difluoromethyl-, HCFE-235ca2 (enflurane)",Elementary flows/Emission to air/low population density,705.0,kg CO2 eq/kg
+"Ether, 2-chloro-1,1,2-trifluoroethyl difluoromethyl-, HCFE-235ca2 (enflurane)","Elementary flows/Emission to air/low population density, long-term",705.0,kg CO2 eq/kg
+"Ether, 2-chloro-1,1,2-trifluoroethyl difluoromethyl-, HCFE-235ca2 (enflurane)",Elementary flows/Emission to air/lower stratosphere + upper troposphere,705.0,kg CO2 eq/kg
+"Ether, 2-chloro-1,1,2-trifluoroethyl difluoromethyl-, HCFE-235ca2 (enflurane)",Elementary flows/Emission to air/unspecified,705.0,kg CO2 eq/kg
+"Ether, bis(2,2,2-trifluoroethyl)-",Elementary flows/Emission to air/unspecified,20.0,kg CO2 eq/kg
+"Ether, di(difluoromethyl), HFE-134",Elementary flows/Emission to air/high population density,6510.0,kg CO2 eq/kg
+"Ether, di(difluoromethyl), HFE-134",Elementary flows/Emission to air/low population density,6510.0,kg CO2 eq/kg
+"Ether, di(difluoromethyl), HFE-134","Elementary flows/Emission to air/low population density, long-term",6510.0,kg CO2 eq/kg
+"Ether, di(difluoromethyl), HFE-134",Elementary flows/Emission to air/lower stratosphere + upper troposphere,6510.0,kg CO2 eq/kg
+"Ether, di(difluoromethyl), HFE-134",Elementary flows/Emission to air/unspecified,6510.0,kg CO2 eq/kg
+"Ether, difluoromethyl 1,2,2,2-tetrafluoroethyl-, HFE-236ea2 (desflurane)",Elementary flows/Emission to air/unspecified,2140.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245cb2",Elementary flows/Emission to air/high population density,790.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245cb2",Elementary flows/Emission to air/low population density,790.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245cb2","Elementary flows/Emission to air/low population density, long-term",790.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245cb2",Elementary flows/Emission to air/lower stratosphere + upper troposphere,790.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245cb2",Elementary flows/Emission to air/unspecified,790.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245fa1",Elementary flows/Emission to air/high population density,997.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245fa1",Elementary flows/Emission to air/low population density,997.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245fa1","Elementary flows/Emission to air/low population density, long-term",997.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245fa1",Elementary flows/Emission to air/unspecified,997.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245fa2",Elementary flows/Emission to air/high population density,981.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245fa2",Elementary flows/Emission to air/low population density,981.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245fa2","Elementary flows/Emission to air/low population density, long-term",981.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245fa2",Elementary flows/Emission to air/lower stratosphere + upper troposphere,981.0,kg CO2 eq/kg
+"Ether, difluoromethyl 2,2,2-trifluoroethyl-, HFE-245fa2",Elementary flows/Emission to air/unspecified,981.0,kg CO2 eq/kg
+"Ether, ethyl 1,1,2,2-tetrafluoroethyl-, HFE-374pc2",Elementary flows/Emission to air/high population density,758.0,kg CO2 eq/kg
+"Ether, ethyl 1,1,2,2-tetrafluoroethyl-, HFE-374pc2",Elementary flows/Emission to air/low population density,758.0,kg CO2 eq/kg
+"Ether, ethyl 1,1,2,2-tetrafluoroethyl-, HFE-374pc2","Elementary flows/Emission to air/low population density, long-term",758.0,kg CO2 eq/kg
+"Ether, ethyl 1,1,2,2-tetrafluoroethyl-, HFE-374pc2",Elementary flows/Emission to air/lower stratosphere + upper troposphere,758.0,kg CO2 eq/kg
+"Ether, ethyl 1,1,2,2-tetrafluoroethyl-, HFE-374pc2",Elementary flows/Emission to air/unspecified,758.0,kg CO2 eq/kg
+"Ether, ethyl trifluoromethyl-, HFE-263m1",Elementary flows/Emission to air/unspecified,36.0,kg CO2 eq/kg
+"Ether, i-nonafluorobutane ethyl-, HFE569sf2 (i-HFE-7200)",Elementary flows/Emission to air/unspecified,54.0,kg CO2 eq/kg
+"Ether, n-nonafluorobutane ethyl-, HFE569sf2 (n-HFE-7200)",Elementary flows/Emission to air/unspecified,79.0,kg CO2 eq/kg
+"Ether, nonafluorobutane ethyl-, HFE569sf2 (HFE-7200)",Elementary flows/Emission to air/high population density,69.0,kg CO2 eq/kg
+"Ether, nonafluorobutane ethyl-, HFE569sf2 (HFE-7200)",Elementary flows/Emission to air/low population density,69.0,kg CO2 eq/kg
+"Ether, nonafluorobutane ethyl-, HFE569sf2 (HFE-7200)","Elementary flows/Emission to air/low population density, long-term",69.0,kg CO2 eq/kg
+"Ether, nonafluorobutane ethyl-, HFE569sf2 (HFE-7200)",Elementary flows/Emission to air/unspecified,69.0,kg CO2 eq/kg
+"Ether, pentafluorodimethyl-, HFE-125",Elementary flows/Emission to air/unspecified,14000.0,kg CO2 eq/kg
+"Fluoridate, 1,1-difluoroethyl carbono-",Elementary flows/Emission to air/unspecified,33.0,kg CO2 eq/kg
+"Fluoridate, methyl carbono-",Elementary flows/Emission to air/unspecified,116.0,kg CO2 eq/kg
+Fluoroxene,Elementary flows/Emission to air/unspecified,0.066,kg CO2 eq/kg
+"Formate, 1,1,1,3,3,3-hexafluoropropan-2-yl-",Elementary flows/Emission to air/unspecified,403.0,kg CO2 eq/kg
+"Formate, 1,2,2,2-tetrafluoroethyl-",Elementary flows/Emission to air/unspecified,569.0,kg CO2 eq/kg
+"Formate, 2,2,2-trifluoroethyl-",Elementary flows/Emission to air/unspecified,41.0,kg CO2 eq/kg
+"Formate, 3,3,3-trifluoropropyl-",Elementary flows/Emission to air/unspecified,21.0,kg CO2 eq/kg
+"Formate, perfluorobutyl-",Elementary flows/Emission to air/unspecified,475.0,kg CO2 eq/kg
+"Formate, perfluoroethyl-",Elementary flows/Emission to air/unspecified,703.0,kg CO2 eq/kg
+"Formate, perfluoropropyl-",Elementary flows/Emission to air/unspecified,456.0,kg CO2 eq/kg
+Halothane,Elementary flows/Emission to air/indoor,50.0,kg CO2 eq/kg
+Halothane,Elementary flows/Emission to air/unspecified,50.0,kg CO2 eq/kg
+"Heptanol, 3,3,4,4,5,5,6,6,7,7,7-undecafluoro-",Elementary flows/Emission to air/unspecified,0.166,kg CO2 eq/kg
+"Hexane, perfluoro-",Elementary flows/Emission to air/high population density,8780.0,kg CO2 eq/kg
+"Hexane, perfluoro-",Elementary flows/Emission to air/low population density,8780.0,kg CO2 eq/kg
+"Hexane, perfluoro-","Elementary flows/Emission to air/low population density, long-term",8780.0,kg CO2 eq/kg
+"Hexane, perfluoro-",Elementary flows/Emission to air/lower stratosphere + upper troposphere,8780.0,kg CO2 eq/kg
+"Hexane, perfluoro-",Elementary flows/Emission to air/unspecified,8780.0,kg CO2 eq/kg
+HFE-227EA,Elementary flows/Emission to air/high population density,7380.0,kg CO2 eq/kg
+HFE-227EA,Elementary flows/Emission to air/low population density,7380.0,kg CO2 eq/kg
+HFE-227EA,"Elementary flows/Emission to air/low population density, long-term",7380.0,kg CO2 eq/kg
+HFE-227EA,Elementary flows/Emission to air/unspecified,7380.0,kg CO2 eq/kg
+HFE-236ca12 (HG-10),Elementary flows/Emission to air/high population density,6260.0,kg CO2 eq/kg
+HFE-236ca12 (HG-10),Elementary flows/Emission to air/low population density,6260.0,kg CO2 eq/kg
+HFE-236ca12 (HG-10),"Elementary flows/Emission to air/low population density, long-term",6260.0,kg CO2 eq/kg
+HFE-236ca12 (HG-10),Elementary flows/Emission to air/unspecified,6260.0,kg CO2 eq/kg
+HFE-263fb2,Elementary flows/Emission to air/high population density,2.0,kg CO2 eq/kg
+HFE-263fb2,Elementary flows/Emission to air/low population density,2.0,kg CO2 eq/kg
+HFE-263fb2,"Elementary flows/Emission to air/low population density, long-term",2.0,kg CO2 eq/kg
+HFE-263fb2,Elementary flows/Emission to air/unspecified,2.0,kg CO2 eq/kg
+HFE-329mcc2,Elementary flows/Emission to air/high population density,3600.0,kg CO2 eq/kg
+HFE-329mcc2,Elementary flows/Emission to air/low population density,3600.0,kg CO2 eq/kg
+HFE-329mcc2,"Elementary flows/Emission to air/low population density, long-term",3600.0,kg CO2 eq/kg
+HFE-329mcc2,Elementary flows/Emission to air/unspecified,3600.0,kg CO2 eq/kg
+HFE-338mcf2,Elementary flows/Emission to air/high population density,1120.0,kg CO2 eq/kg
+HFE-338mcf2,Elementary flows/Emission to air/low population density,1120.0,kg CO2 eq/kg
+HFE-338mcf2,"Elementary flows/Emission to air/low population density, long-term",1120.0,kg CO2 eq/kg
+HFE-338mcf2,Elementary flows/Emission to air/unspecified,1120.0,kg CO2 eq/kg
+HFE-338pcc13 (HG-01),Elementary flows/Emission to air/high population density,3470.0,kg CO2 eq/kg
+HFE-338pcc13 (HG-01),Elementary flows/Emission to air/low population density,3470.0,kg CO2 eq/kg
+HFE-338pcc13 (HG-01),"Elementary flows/Emission to air/low population density, long-term",3470.0,kg CO2 eq/kg
+HFE-338pcc13 (HG-01),Elementary flows/Emission to air/unspecified,3470.0,kg CO2 eq/kg
+HFE-347pcf2,Elementary flows/Emission to air/unspecified,1070.0,kg CO2 eq/kg
+HFE-43-10pccc124 (H-Galden1040x),Elementary flows/Emission to air/high population density,3350.0,kg CO2 eq/kg
+HFE-43-10pccc124 (H-Galden1040x),Elementary flows/Emission to air/low population density,3350.0,kg CO2 eq/kg
+HFE-43-10pccc124 (H-Galden1040x),"Elementary flows/Emission to air/low population density, long-term",3350.0,kg CO2 eq/kg
+HFE-43-10pccc124 (H-Galden1040x),Elementary flows/Emission to air/unspecified,3350.0,kg CO2 eq/kg
+HG-02,Elementary flows/Emission to air/unspecified,3250.0,kg CO2 eq/kg
+HG-03,Elementary flows/Emission to air/unspecified,3400.0,kg CO2 eq/kg
+Methane,Elementary flows/Emission to air/high population density,36.8,kg CO2 eq/kg
+Methane,Elementary flows/Emission to air/low population density,36.8,kg CO2 eq/kg
+Methane,"Elementary flows/Emission to air/low population density, long-term",36.8,kg CO2 eq/kg
+Methane,Elementary flows/Emission to air/lower stratosphere + upper troposphere,36.8,kg CO2 eq/kg
+Methane,Elementary flows/Emission to air/unspecified,36.8,kg CO2 eq/kg
+"Methane, (difluoromethoxy)((difluoromethoxy)difluoromethoxy)difluoro-",Elementary flows/Emission to air/unspecified,6200.0,kg CO2 eq/kg
+"Methane, biogenic",Elementary flows/Emission to air/high population density,34.0,kg CO2 eq/kg
+"Methane, biogenic",Elementary flows/Emission to air/high population density,34.0,kg CO2 eq/kg
+"Methane, biogenic",Elementary flows/Emission to air/indoor,34.0,kg CO2 eq/kg
+"Methane, biogenic",Elementary flows/Emission to air/indoor,34.0,kg CO2 eq/kg
+"Methane, biogenic",Elementary flows/Emission to air/low population density,34.0,kg CO2 eq/kg
+"Methane, biogenic",Elementary flows/Emission to air/low population density,34.0,kg CO2 eq/kg
+"Methane, biogenic","Elementary flows/Emission to air/low population density, long-term",34.0,kg CO2 eq/kg
+"Methane, biogenic",Elementary flows/Emission to air/lower stratosphere + upper troposphere,34.0,kg CO2 eq/kg
+"Methane, biogenic",Elementary flows/Emission to air/unspecified,34.0,kg CO2 eq/kg
+"Methane, bromo-, Halon 1001",Elementary flows/Emission to air/high population density,3.0,kg CO2 eq/kg
+"Methane, bromo-, Halon 1001",Elementary flows/Emission to air/indoor,3.0,kg CO2 eq/kg
+"Methane, bromo-, Halon 1001",Elementary flows/Emission to air/low population density,3.0,kg CO2 eq/kg
+"Methane, bromo-, Halon 1001","Elementary flows/Emission to air/low population density, long-term",3.0,kg CO2 eq/kg
+"Methane, bromo-, Halon 1001",Elementary flows/Emission to air/lower stratosphere + upper troposphere,3.0,kg CO2 eq/kg
+"Methane, bromo-, Halon 1001",Elementary flows/Emission to air/unspecified,3.0,kg CO2 eq/kg
+"Methane, bromochlorodifluoro-, Halon 1211",Elementary flows/Emission to air/high population density,2070.0,kg CO2 eq/kg
+"Methane, bromochlorodifluoro-, Halon 1211",Elementary flows/Emission to air/low population density,2070.0,kg CO2 eq/kg
+"Methane, bromochlorodifluoro-, Halon 1211","Elementary flows/Emission to air/low population density, long-term",2070.0,kg CO2 eq/kg
+"Methane, bromochlorodifluoro-, Halon 1211",Elementary flows/Emission to air/lower stratosphere + upper troposphere,2070.0,kg CO2 eq/kg
+"Methane, bromochlorodifluoro-, Halon 1211",Elementary flows/Emission to air/unspecified,2070.0,kg CO2 eq/kg
+"Methane, bromodifluoro-, Halon 1201",Elementary flows/Emission to air/high population density,454.0,kg CO2 eq/kg
+"Methane, bromodifluoro-, Halon 1201",Elementary flows/Emission to air/low population density,454.0,kg CO2 eq/kg
+"Methane, bromodifluoro-, Halon 1201","Elementary flows/Emission to air/low population density, long-term",454.0,kg CO2 eq/kg
+"Methane, bromodifluoro-, Halon 1201",Elementary flows/Emission to air/lower stratosphere + upper troposphere,454.0,kg CO2 eq/kg
+"Methane, bromodifluoro-, Halon 1201",Elementary flows/Emission to air/unspecified,454.0,kg CO2 eq/kg
+"Methane, bromotrifluoro-, Halon 1301",Elementary flows/Emission to air/high population density,7150.0,kg CO2 eq/kg
+"Methane, bromotrifluoro-, Halon 1301",Elementary flows/Emission to air/low population density,7150.0,kg CO2 eq/kg
+"Methane, bromotrifluoro-, Halon 1301","Elementary flows/Emission to air/low population density, long-term",7150.0,kg CO2 eq/kg
+"Methane, bromotrifluoro-, Halon 1301",Elementary flows/Emission to air/lower stratosphere + upper troposphere,7150.0,kg CO2 eq/kg
+"Methane, bromotrifluoro-, Halon 1301",Elementary flows/Emission to air/unspecified,7150.0,kg CO2 eq/kg
+"Methane, chlorodifluoro-, HCFC-22",Elementary flows/Emission to air/high population density,2110.0,kg CO2 eq/kg
+"Methane, chlorodifluoro-, HCFC-22",Elementary flows/Emission to air/indoor,2110.0,kg CO2 eq/kg
+"Methane, chlorodifluoro-, HCFC-22",Elementary flows/Emission to air/low population density,2110.0,kg CO2 eq/kg
+"Methane, chlorodifluoro-, HCFC-22","Elementary flows/Emission to air/low population density, long-term",2110.0,kg CO2 eq/kg
+"Methane, chlorodifluoro-, HCFC-22",Elementary flows/Emission to air/lower stratosphere + upper troposphere,2110.0,kg CO2 eq/kg
+"Methane, chlorodifluoro-, HCFC-22",Elementary flows/Emission to air/unspecified,2110.0,kg CO2 eq/kg
+"Methane, chlorotrifluoro-, CFC-13",Elementary flows/Emission to air/high population density,15500.0,kg CO2 eq/kg
+"Methane, chlorotrifluoro-, CFC-13",Elementary flows/Emission to air/low population density,15500.0,kg CO2 eq/kg
+"Methane, chlorotrifluoro-, CFC-13","Elementary flows/Emission to air/low population density, long-term",15500.0,kg CO2 eq/kg
+"Methane, chlorotrifluoro-, CFC-13",Elementary flows/Emission to air/lower stratosphere + upper troposphere,15500.0,kg CO2 eq/kg
+"Methane, chlorotrifluoro-, CFC-13",Elementary flows/Emission to air/unspecified,15500.0,kg CO2 eq/kg
+"Methane, dibromo-",Elementary flows/Emission to air/high population density,1.0,kg CO2 eq/kg
+"Methane, dibromo-",Elementary flows/Emission to air/low population density,1.0,kg CO2 eq/kg
+"Methane, dibromo-","Elementary flows/Emission to air/low population density, long-term",1.0,kg CO2 eq/kg
+"Methane, dibromo-",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1.0,kg CO2 eq/kg
+"Methane, dibromo-",Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+"Methane, dibromodifluoro-, Halon 1202",Elementary flows/Emission to air/high population density,280.0,kg CO2 eq/kg
+"Methane, dibromodifluoro-, Halon 1202",Elementary flows/Emission to air/low population density,280.0,kg CO2 eq/kg
+"Methane, dibromodifluoro-, Halon 1202","Elementary flows/Emission to air/low population density, long-term",280.0,kg CO2 eq/kg
+"Methane, dibromodifluoro-, Halon 1202",Elementary flows/Emission to air/lower stratosphere + upper troposphere,280.0,kg CO2 eq/kg
+"Methane, dibromodifluoro-, Halon 1202",Elementary flows/Emission to air/unspecified,280.0,kg CO2 eq/kg
+"Methane, dichloro-, HCC-30",Elementary flows/Emission to air/high population density,11.0,kg CO2 eq/kg
+"Methane, dichloro-, HCC-30",Elementary flows/Emission to air/indoor,11.0,kg CO2 eq/kg
+"Methane, dichloro-, HCC-30",Elementary flows/Emission to air/low population density,11.0,kg CO2 eq/kg
+"Methane, dichloro-, HCC-30","Elementary flows/Emission to air/low population density, long-term",11.0,kg CO2 eq/kg
+"Methane, dichloro-, HCC-30",Elementary flows/Emission to air/lower stratosphere + upper troposphere,11.0,kg CO2 eq/kg
+"Methane, dichloro-, HCC-30",Elementary flows/Emission to air/unspecified,11.0,kg CO2 eq/kg
+"Methane, dichlorodifluoro-, CFC-12",Elementary flows/Emission to air/high population density,11500.0,kg CO2 eq/kg
+"Methane, dichlorodifluoro-, CFC-12",Elementary flows/Emission to air/indoor,11500.0,kg CO2 eq/kg
+"Methane, dichlorodifluoro-, CFC-12",Elementary flows/Emission to air/low population density,11500.0,kg CO2 eq/kg
+"Methane, dichlorodifluoro-, CFC-12","Elementary flows/Emission to air/low population density, long-term",11500.0,kg CO2 eq/kg
+"Methane, dichlorodifluoro-, CFC-12",Elementary flows/Emission to air/lower stratosphere + upper troposphere,11500.0,kg CO2 eq/kg
+"Methane, dichlorodifluoro-, CFC-12",Elementary flows/Emission to air/unspecified,11500.0,kg CO2 eq/kg
+"Methane, dichlorofluoro-, HCFC-21",Elementary flows/Emission to air/high population density,179.0,kg CO2 eq/kg
+"Methane, dichlorofluoro-, HCFC-21",Elementary flows/Emission to air/low population density,179.0,kg CO2 eq/kg
+"Methane, dichlorofluoro-, HCFC-21","Elementary flows/Emission to air/low population density, long-term",179.0,kg CO2 eq/kg
+"Methane, dichlorofluoro-, HCFC-21",Elementary flows/Emission to air/lower stratosphere + upper troposphere,179.0,kg CO2 eq/kg
+"Methane, dichlorofluoro-, HCFC-21",Elementary flows/Emission to air/unspecified,179.0,kg CO2 eq/kg
+"Methane, difluoro(fluoromethoxy)-",Elementary flows/Emission to air/unspecified,748.0,kg CO2 eq/kg
+"Methane, difluoro(methoxy)-",Elementary flows/Emission to air/unspecified,175.0,kg CO2 eq/kg
+"Methane, difluoro-, HFC-32",Elementary flows/Emission to air/high population density,817.0,kg CO2 eq/kg
+"Methane, difluoro-, HFC-32",Elementary flows/Emission to air/low population density,817.0,kg CO2 eq/kg
+"Methane, difluoro-, HFC-32","Elementary flows/Emission to air/low population density, long-term",817.0,kg CO2 eq/kg
+"Methane, difluoro-, HFC-32",Elementary flows/Emission to air/lower stratosphere + upper troposphere,817.0,kg CO2 eq/kg
+"Methane, difluoro-, HFC-32",Elementary flows/Emission to air/unspecified,817.0,kg CO2 eq/kg
+"Methane, fluoro(fluoromethoxy)-",Elementary flows/Emission to air/unspecified,159.0,kg CO2 eq/kg
+"Methane, fluoro(methoxy)-",Elementary flows/Emission to air/unspecified,15.0,kg CO2 eq/kg
+"Methane, fluoro-, HFC-41",Elementary flows/Emission to air/high population density,141.0,kg CO2 eq/kg
+"Methane, fluoro-, HFC-41",Elementary flows/Emission to air/low population density,141.0,kg CO2 eq/kg
+"Methane, fluoro-, HFC-41","Elementary flows/Emission to air/low population density, long-term",141.0,kg CO2 eq/kg
+"Methane, fluoro-, HFC-41",Elementary flows/Emission to air/lower stratosphere + upper troposphere,141.0,kg CO2 eq/kg
+"Methane, fluoro-, HFC-41",Elementary flows/Emission to air/unspecified,141.0,kg CO2 eq/kg
+"Methane, fossil",Elementary flows/Emission to air/high population density,36.8,kg CO2 eq/kg
+"Methane, fossil",Elementary flows/Emission to air/indoor,36.8,kg CO2 eq/kg
+"Methane, fossil",Elementary flows/Emission to air/low population density,36.8,kg CO2 eq/kg
+"Methane, fossil","Elementary flows/Emission to air/low population density, long-term",36.8,kg CO2 eq/kg
+"Methane, fossil",Elementary flows/Emission to air/lower stratosphere + upper troposphere,36.8,kg CO2 eq/kg
+"Methane, fossil",Elementary flows/Emission to air/unspecified,36.8,kg CO2 eq/kg
+"Methane, from soil or biomass stock",Elementary flows/Emission to air/indoor,36.8,kg CO2 eq/kg
+"Methane, from soil or biomass stock",Elementary flows/Emission to air/low population density,36.8,kg CO2 eq/kg
+"Methane, iodotrifluoro-",Elementary flows/Emission to air/high population density,909.0,kg CO2 eq/kg
+"Methane, iodotrifluoro-",Elementary flows/Emission to air/low population density,909.0,kg CO2 eq/kg
+"Methane, iodotrifluoro-","Elementary flows/Emission to air/low population density, long-term",909.0,kg CO2 eq/kg
+"Methane, iodotrifluoro-",Elementary flows/Emission to air/lower stratosphere + upper troposphere,909.0,kg CO2 eq/kg
+"Methane, iodotrifluoro-",Elementary flows/Emission to air/unspecified,909.0,kg CO2 eq/kg
+"Methane, land transformation",Elementary flows/Emission to air/high population density,36.8,kg CO2 eq/kg
+"Methane, land transformation",Elementary flows/Emission to air/indoor,36.8,kg CO2 eq/kg
+"Methane, land transformation",Elementary flows/Emission to air/low population density,36.8,kg CO2 eq/kg
+"Methane, land transformation","Elementary flows/Emission to air/low population density, long-term",36.8,kg CO2 eq/kg
+"Methane, land transformation",Elementary flows/Emission to air/lower stratosphere + upper troposphere,36.8,kg CO2 eq/kg
+"Methane, land transformation",Elementary flows/Emission to air/unspecified,36.8,kg CO2 eq/kg
+"Methane, monochloro-, R-40",Elementary flows/Emission to air/high population density,15.0,kg CO2 eq/kg
+"Methane, monochloro-, R-40",Elementary flows/Emission to air/indoor,15.0,kg CO2 eq/kg
+"Methane, monochloro-, R-40",Elementary flows/Emission to air/low population density,15.0,kg CO2 eq/kg
+"Methane, monochloro-, R-40","Elementary flows/Emission to air/low population density, long-term",15.0,kg CO2 eq/kg
+"Methane, monochloro-, R-40",Elementary flows/Emission to air/lower stratosphere + upper troposphere,15.0,kg CO2 eq/kg
+"Methane, monochloro-, R-40",Elementary flows/Emission to air/unspecified,15.0,kg CO2 eq/kg
+"Methane, tetrachloro-, CFC-10",Elementary flows/Emission to air/high population density,2020.0,kg CO2 eq/kg
+"Methane, tetrachloro-, CFC-10",Elementary flows/Emission to air/indoor,2020.0,kg CO2 eq/kg
+"Methane, tetrachloro-, CFC-10",Elementary flows/Emission to air/unspecified,2020.0,kg CO2 eq/kg
+"Methane, tetrachloro-, R-10",Elementary flows/Emission to air/high population density,2020.0,kg CO2 eq/kg
+"Methane, tetrachloro-, R-10",Elementary flows/Emission to air/unspecified,2020.0,kg CO2 eq/kg
+"Methane, tetrafluoro-, R-14",Elementary flows/Emission to air/high population density,7350.0,kg CO2 eq/kg
+"Methane, tetrafluoro-, R-14",Elementary flows/Emission to air/low population density,7350.0,kg CO2 eq/kg
+"Methane, tetrafluoro-, R-14","Elementary flows/Emission to air/low population density, long-term",7350.0,kg CO2 eq/kg
+"Methane, tetrafluoro-, R-14",Elementary flows/Emission to air/lower stratosphere + upper troposphere,7350.0,kg CO2 eq/kg
+"Methane, tetrafluoro-, R-14",Elementary flows/Emission to air/unspecified,7350.0,kg CO2 eq/kg
+"Methane, trichlorofluoro-, CFC-11",Elementary flows/Emission to air/high population density,5350.0,kg CO2 eq/kg
+"Methane, trichlorofluoro-, CFC-11",Elementary flows/Emission to air/indoor,5350.0,kg CO2 eq/kg
+"Methane, trichlorofluoro-, CFC-11",Elementary flows/Emission to air/low population density,5350.0,kg CO2 eq/kg
+"Methane, trichlorofluoro-, CFC-11","Elementary flows/Emission to air/low population density, long-term",5350.0,kg CO2 eq/kg
+"Methane, trichlorofluoro-, CFC-11",Elementary flows/Emission to air/lower stratosphere + upper troposphere,5350.0,kg CO2 eq/kg
+"Methane, trichlorofluoro-, CFC-11",Elementary flows/Emission to air/unspecified,5350.0,kg CO2 eq/kg
+"Methane, trifluoro-, HFC-23",Elementary flows/Emission to air/high population density,13900.0,kg CO2 eq/kg
+"Methane, trifluoro-, HFC-23",Elementary flows/Emission to air/low population density,13900.0,kg CO2 eq/kg
+"Methane, trifluoro-, HFC-23","Elementary flows/Emission to air/low population density, long-term",13900.0,kg CO2 eq/kg
+"Methane, trifluoro-, HFC-23",Elementary flows/Emission to air/lower stratosphere + upper troposphere,13900.0,kg CO2 eq/kg
+"Methane, trifluoro-, HFC-23",Elementary flows/Emission to air/unspecified,13900.0,kg CO2 eq/kg
+Methyl acetate,Elementary flows/Emission to air/high population density,3.0,kg CO2 eq/kg
+Methyl acetate,Elementary flows/Emission to air/indoor,3.0,kg CO2 eq/kg
+Methyl acetate,Elementary flows/Emission to air/low population density,3.0,kg CO2 eq/kg
+Methyl acetate,"Elementary flows/Emission to air/low population density, long-term",3.0,kg CO2 eq/kg
+Methyl acetate,Elementary flows/Emission to air/lower stratosphere + upper troposphere,3.0,kg CO2 eq/kg
+Methyl acetate,Elementary flows/Emission to air/unspecified,3.0,kg CO2 eq/kg
+Methyl formate,Elementary flows/Emission to air/high population density,712.0,kg CO2 eq/kg
+Methyl formate,Elementary flows/Emission to air/indoor,712.0,kg CO2 eq/kg
+Methyl formate,Elementary flows/Emission to air/low population density,712.0,kg CO2 eq/kg
+Methyl formate,"Elementary flows/Emission to air/low population density, long-term",712.0,kg CO2 eq/kg
+Methyl formate,Elementary flows/Emission to air/lower stratosphere + upper troposphere,712.0,kg CO2 eq/kg
+Methyl formate,Elementary flows/Emission to air/unspecified,712.0,kg CO2 eq/kg
+Methyl perfluoroisopropyl ether,Elementary flows/Emission to air/unspecified,440.0,kg CO2 eq/kg
+Nitrogen fluoride,Elementary flows/Emission to air/high population density,17900.0,kg CO2 eq/kg
+Nitrogen fluoride,Elementary flows/Emission to air/low population density,17900.0,kg CO2 eq/kg
+Nitrogen fluoride,"Elementary flows/Emission to air/low population density, long-term",17900.0,kg CO2 eq/kg
+Nitrogen fluoride,Elementary flows/Emission to air/lower stratosphere + upper troposphere,17900.0,kg CO2 eq/kg
+Nitrogen fluoride,Elementary flows/Emission to air/unspecified,17900.0,kg CO2 eq/kg
+"Nonanol, 3,3,4,4,5,5,6,6,7,7,8,8,9,9,9-pentadecafluoro-",Elementary flows/Emission to air/unspecified,0.229,kg CO2 eq/kg
+Octa deca fluoro octane,Elementary flows/Emission to air/unspecified,8460.0,kg CO2 eq/kg
+Pentafluorobutene-1,Elementary flows/Emission to air/unspecified,0.154,kg CO2 eq/kg
+"Pentane, 2,3-dihydroperfluoro-, HFC-4310mee",Elementary flows/Emission to air/high population density,1950.0,kg CO2 eq/kg
+"Pentane, 2,3-dihydroperfluoro-, HFC-4310mee",Elementary flows/Emission to air/low population density,1950.0,kg CO2 eq/kg
+"Pentane, 2,3-dihydroperfluoro-, HFC-4310mee","Elementary flows/Emission to air/low population density, long-term",1950.0,kg CO2 eq/kg
+"Pentane, 2,3-dihydroperfluoro-, HFC-4310mee",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1950.0,kg CO2 eq/kg
+"Pentane, 2,3-dihydroperfluoro-, HFC-4310mee",Elementary flows/Emission to air/unspecified,1950.0,kg CO2 eq/kg
+"Pentane, perfluoro-",Elementary flows/Emission to air/high population density,9480.0,kg CO2 eq/kg
+"Pentane, perfluoro-",Elementary flows/Emission to air/low population density,9480.0,kg CO2 eq/kg
+"Pentane, perfluoro-","Elementary flows/Emission to air/low population density, long-term",9480.0,kg CO2 eq/kg
+"Pentane, perfluoro-",Elementary flows/Emission to air/lower stratosphere + upper troposphere,9480.0,kg CO2 eq/kg
+"Pentanol, 2,2,3,3,4,4,5,5-octafluorocyclo-",Elementary flows/Emission to air/unspecified,16.0,kg CO2 eq/kg
+"Pentanone, 1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-",Elementary flows/Emission to air/unspecified,0.121,kg CO2 eq/kg
+Perfluorobut-1-ene,Elementary flows/Emission to air/unspecified,0.111,kg CO2 eq/kg
+Perfluorobut-2-ene,Elementary flows/Emission to air/unspecified,2.0,kg CO2 eq/kg
+"Perfluorobuta-1,3-diene",Elementary flows/Emission to air/unspecified,0.00435,kg CO2 eq/kg
+Perfluorocyclopentene,Elementary flows/Emission to air/unspecified,2.0,kg CO2 eq/kg
+Perfluorodecalin (trans),Elementary flows/Emission to air/unspecified,6980.0,kg CO2 eq/kg
+Perfluoroheptane,Elementary flows/Emission to air/unspecified,8680.0,kg CO2 eq/kg
+Perfluoropentane,Elementary flows/Emission to air/unspecified,9480.0,kg CO2 eq/kg
+Perfluoropropene,Elementary flows/Emission to air/unspecified,0.0853,kg CO2 eq/kg
+PFC-9-1-18,Elementary flows/Emission to air/high population density,7980.0,kg CO2 eq/kg
+PFC-9-1-18,Elementary flows/Emission to air/low population density,7980.0,kg CO2 eq/kg
+PFC-9-1-18,"Elementary flows/Emission to air/low population density, long-term",7980.0,kg CO2 eq/kg
+PFC-9-1-18,Elementary flows/Emission to air/lower stratosphere + upper troposphere,7980.0,kg CO2 eq/kg
+PFC-9-1-18,Elementary flows/Emission to air/unspecified,7980.0,kg CO2 eq/kg
+PFPMIE,Elementary flows/Emission to air/high population density,10800.0,kg CO2 eq/kg
+PFPMIE,Elementary flows/Emission to air/low population density,10800.0,kg CO2 eq/kg
+PFPMIE,"Elementary flows/Emission to air/low population density, long-term",10800.0,kg CO2 eq/kg
+PFPMIE,Elementary flows/Emission to air/unspecified,10800.0,kg CO2 eq/kg
+"Propanal, 3,3,3-trifluoro-",Elementary flows/Emission to air/unspecified,0.0131,kg CO2 eq/kg
+"Propane, 1,1,1,2,2,3,3-heptafluoro-, HFC-227ca",Elementary flows/Emission to air/unspecified,3080.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,2,3,3-heptafluoro-3-(1,2,2,2-tetrafluoroethoxy)-",Elementary flows/Emission to air/unspecified,7370.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,2,3-hexafluoro-, HFC-236cb",Elementary flows/Emission to air/high population density,1440.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,2,3-hexafluoro-, HFC-236cb",Elementary flows/Emission to air/low population density,1440.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,2,3-hexafluoro-, HFC-236cb","Elementary flows/Emission to air/low population density, long-term",1440.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,2,3-hexafluoro-, HFC-236cb",Elementary flows/Emission to air/lower stratosphere + upper troposphere,1440.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,2,3-hexafluoro-, HFC-236cb",Elementary flows/Emission to air/unspecified,1440.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,2-pentafluoro-, HFC-245cb",Elementary flows/Emission to air/unspecified,5300.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3,3,3-heptafluoro-, HFC-227ea",Elementary flows/Emission to air/high population density,3860.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3,3,3-heptafluoro-, HFC-227ea",Elementary flows/Emission to air/low population density,3860.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3,3,3-heptafluoro-, HFC-227ea","Elementary flows/Emission to air/low population density, long-term",3860.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3,3,3-heptafluoro-, HFC-227ea",Elementary flows/Emission to air/lower stratosphere + upper troposphere,3860.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3,3,3-heptafluoro-, HFC-227ea",Elementary flows/Emission to air/unspecified,3860.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3,3-hexafluoro-, HFC-236ea",Elementary flows/Emission to air/high population density,1600.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3,3-hexafluoro-, HFC-236ea",Elementary flows/Emission to air/low population density,1600.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3,3-hexafluoro-, HFC-236ea","Elementary flows/Emission to air/low population density, long-term",1600.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3,3-hexafluoro-, HFC-236ea",Elementary flows/Emission to air/unspecified,1600.0,kg CO2 eq/kg
+"Propane, 1,1,1,2,3-pentafluoro-, HFC-245eb",Elementary flows/Emission to air/unspecified,352.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3,3-hexafluoro-, HCFC-236fa",Elementary flows/Emission to air/high population density,9000.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3,3-hexafluoro-, HCFC-236fa",Elementary flows/Emission to air/low population density,9000.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3,3-hexafluoro-, HCFC-236fa","Elementary flows/Emission to air/low population density, long-term",9000.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3,3-hexafluoro-, HCFC-236fa",Elementary flows/Emission to air/lower stratosphere + upper troposphere,9000.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3,3-hexafluoro-, HCFC-236fa",Elementary flows/Emission to air/unspecified,9000.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3,3-Hexafluoro-2-(difluoromethoxy)",Elementary flows/Emission to air/unspecified,3080.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3,3-hexafluoro-2-(fluoromethoxy)-",Elementary flows/Emission to air/unspecified,262.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3,3-hexafluoro-2-methoxy-(9CI)",Elementary flows/Emission to air/unspecified,17.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3-pentafluoro-, HFC-245fa","Elementary flows/Emission to air/low population density, long-term",1030.0,kg CO2 eq/kg
+"Propane, 1,1,1,3,3-pentafluoro-, HFC-245fa",Elementary flows/Emission to air/unspecified,1030.0,kg CO2 eq/kg
+"Propane, 1,1,1-trifluoro-, HFC-263fb",Elementary flows/Emission to air/unspecified,92.0,kg CO2 eq/kg
+"Propane, 1,1,2,2,3-pentafluoro-, HFC-245ca",Elementary flows/Emission to air/high population density,863.0,kg CO2 eq/kg
+"Propane, 1,1,2,2,3-pentafluoro-, HFC-245ca",Elementary flows/Emission to air/low population density,863.0,kg CO2 eq/kg
+"Propane, 1,1,2,2,3-pentafluoro-, HFC-245ca","Elementary flows/Emission to air/low population density, long-term",863.0,kg CO2 eq/kg
+"Propane, 1,1,2,2,3-pentafluoro-, HFC-245ca",Elementary flows/Emission to air/lower stratosphere + upper troposphere,863.0,kg CO2 eq/kg
+"Propane, 1,1,2,2,3-pentafluoro-, HFC-245ca",Elementary flows/Emission to air/unspecified,863.0,kg CO2 eq/kg
+"Propane, 1,1,2,2-tetrafluoro-3-methoxy-",Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+"Propane, 1,1,2,3,3-pentafluoro-, HFC-245ea",Elementary flows/Emission to air/unspecified,285.0,kg CO2 eq/kg
+"Propane, 1,3-dichloro-1,1,2,2,3-pentafluoro-, HCFC-225cb",Elementary flows/Emission to air/high population density,633.0,kg CO2 eq/kg
+"Propane, 1,3-dichloro-1,1,2,2,3-pentafluoro-, HCFC-225cb",Elementary flows/Emission to air/low population density,633.0,kg CO2 eq/kg
+"Propane, 1,3-dichloro-1,1,2,2,3-pentafluoro-, HCFC-225cb","Elementary flows/Emission to air/low population density, long-term",633.0,kg CO2 eq/kg
+"Propane, 1,3-dichloro-1,1,2,2,3-pentafluoro-, HCFC-225cb",Elementary flows/Emission to air/lower stratosphere + upper troposphere,633.0,kg CO2 eq/kg
+"Propane, 1,3-dichloro-1,1,2,2,3-pentafluoro-, HCFC-225cb",Elementary flows/Emission to air/unspecified,633.0,kg CO2 eq/kg
+"Propane, 1-ethoxy-1,1,2,2,3,3,3-heptafluoro",Elementary flows/Emission to air/unspecified,74.0,kg CO2 eq/kg
+"Propane, 1-ethoxy-1,1,2,3,3,3-hexafluoro-",Elementary flows/Emission to air/unspecified,28.0,kg CO2 eq/kg
+"Propane, 2,2-difluoro-, HFC-272ca",Elementary flows/Emission to air/unspecified,175.0,kg CO2 eq/kg
+"Propane, 3,3-dichloro-1,1,1,2,2-pentafluoro-, HCFC-225ca",Elementary flows/Emission to air/high population density,155.0,kg CO2 eq/kg
+"Propane, 3,3-dichloro-1,1,1,2,2-pentafluoro-, HCFC-225ca",Elementary flows/Emission to air/low population density,155.0,kg CO2 eq/kg
+"Propane, 3,3-dichloro-1,1,1,2,2-pentafluoro-, HCFC-225ca","Elementary flows/Emission to air/low population density, long-term",155.0,kg CO2 eq/kg
+"Propane, 3,3-dichloro-1,1,1,2,2-pentafluoro-, HCFC-225ca",Elementary flows/Emission to air/lower stratosphere + upper troposphere,155.0,kg CO2 eq/kg
+"Propane, 3,3-dichloro-1,1,1,2,2-pentafluoro-, HCFC-225ca",Elementary flows/Emission to air/unspecified,155.0,kg CO2 eq/kg
+"Propane, perfluoro-",Elementary flows/Emission to air/high population density,9880.0,kg CO2 eq/kg
+"Propane, perfluoro-",Elementary flows/Emission to air/low population density,9880.0,kg CO2 eq/kg
+"Propane, perfluoro-","Elementary flows/Emission to air/low population density, long-term",9880.0,kg CO2 eq/kg
+"Propane, perfluoro-",Elementary flows/Emission to air/lower stratosphere + upper troposphere,9880.0,kg CO2 eq/kg
+"Propane, perfluoro-",Elementary flows/Emission to air/unspecified,9880.0,kg CO2 eq/kg
+"Propane, perfluorocyclo-",Elementary flows/Emission to air/high population density,10200.0,kg CO2 eq/kg
+"Propane, perfluorocyclo-",Elementary flows/Emission to air/unspecified,10200.0,kg CO2 eq/kg
+"Propanol, 2,2,3,3-tetrafluoro-1-",Elementary flows/Emission to air/unspecified,16.0,kg CO2 eq/kg
+"Propanol, 3,3,3-trifluoro-1-",Elementary flows/Emission to air/unspecified,0.474,kg CO2 eq/kg
+"Propanol, pentafluoro-1-",Elementary flows/Emission to air/unspecified,23.0,kg CO2 eq/kg
+Sulfur hexafluoride,Elementary flows/Emission to air/high population density,26100.0,kg CO2 eq/kg
+Sulfur hexafluoride,Elementary flows/Emission to air/low population density,26100.0,kg CO2 eq/kg
+Sulfur hexafluoride,"Elementary flows/Emission to air/low population density, long-term",26100.0,kg CO2 eq/kg
+Sulfur hexafluoride,Elementary flows/Emission to air/lower stratosphere + upper troposphere,26100.0,kg CO2 eq/kg
+Sulfur hexafluoride,Elementary flows/Emission to air/unspecified,26100.0,kg CO2 eq/kg
+Tetrafluoroethylene,Elementary flows/Emission to air/indoor,0.00353,kg CO2 eq/kg
+Tetrafluoroethylene,Elementary flows/Emission to air/unspecified,0.00353,kg CO2 eq/kg
+"trans-1,3,3,3-Tetrafluoropropene",Elementary flows/Emission to air/unspecified,1.0,kg CO2 eq/kg
+Trifluorobutanol,Elementary flows/Emission to air/unspecified,0.023,kg CO2 eq/kg
+Trifluoroethyl acetate,Elementary flows/Emission to air/high population density,2.0,kg CO2 eq/kg
+Trifluoroethyl acetate,Elementary flows/Emission to air/indoor,2.0,kg CO2 eq/kg
+Trifluoroethyl acetate,Elementary flows/Emission to air/low population density,2.0,kg CO2 eq/kg
+Trifluoroethyl acetate,"Elementary flows/Emission to air/low population density, long-term",2.0,kg CO2 eq/kg
+Trifluoroethyl acetate,Elementary flows/Emission to air/lower stratosphere + upper troposphere,2.0,kg CO2 eq/kg
+Trifluoroethyl acetate,Elementary flows/Emission to air/unspecified,2.0,kg CO2 eq/kg
+trifluoromethyl sulphur pentafluoride,Elementary flows/Emission to air/unspecified,19400.0,kg CO2 eq/kg
+"Trifluoropropene, HFC-1243zf",Elementary flows/Emission to air/unspecified,0.181,kg CO2 eq/kg
+Vinylfluoride,Elementary flows/Emission to air/high population density,0.0207,kg CO2 eq/kg
+Vinylfluoride,Elementary flows/Emission to air/indoor,0.0207,kg CO2 eq/kg
+Vinylfluoride,Elementary flows/Emission to air/low population density,0.0207,kg CO2 eq/kg
+Vinylfluoride,"Elementary flows/Emission to air/low population density, long-term",0.0207,kg CO2 eq/kg
+Vinylfluoride,Elementary flows/Emission to air/lower stratosphere + upper troposphere,0.0207,kg CO2 eq/kg
+Vinylfluoride,Elementary flows/Emission to air/unspecified,0.0207,kg CO2 eq/kg
+"VOC, volatile organic compounds, unspecified origin",Elementary flows/Emission to air/high population density,4.23,kg CO2 eq/kg
+"VOC, volatile organic compounds, unspecified origin",Elementary flows/Emission to air/low population density,4.23,kg CO2 eq/kg
+"VOC, volatile organic compounds, unspecified origin","Elementary flows/Emission to air/low population density, long-term",4.23,kg CO2 eq/kg
+"VOC, volatile organic compounds, unspecified origin",Elementary flows/Emission to air/lower stratosphere + upper troposphere,4.23,kg CO2 eq/kg
+"VOC, volatile organic compounds, unspecified origin",Elementary flows/Emission to air/unspecified,4.23,kg CO2 eq/kg

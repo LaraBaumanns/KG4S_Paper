@@ -1,0 +1,163 @@
+Activity,Flow,FlowType,FlowDirection,Kategorie,Measure,Unit
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Chemicals (unspecified),ProductFlow,Input,Production residues in life cycle/Waste for recovery,-0.002938895,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",energy (recovered),ProductFlow,Input,Energy carriers and technologies/Heat and steam,-1.396491949,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Hydrogen,ProductFlow,Input,Materials production/Inorganic chemicals,1.3130109865e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Mineral waste,ProductFlow,Input,Deposited goods/Consumer waste,-0.000193783,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Plastic (unspecified),ProductFlow,Input,Production residues in life cycle/Waste for recovery,-0.000634066,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Wood,ProductFlow,Input,Production residues in life cycle/Waste for recovery,-4.39253e-08,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Wooden pallet (EURO),ProductFlow,Input,Production residues in life cycle/Waste for recovery,-1.49368e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",carcass meal,WasteFlow,Input,Wastes/Production residues,4.32732e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",municipal waste (unspecified),WasteFlow,Input,Wastes/Production residues,0.0057903788,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Aggregate, natural",ElementaryFlow,Input,Elementary flows/Resource/in ground,6.42933e-07,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Air,ElementaryFlow,Input,Elementary flows/Resource/in air,0.258470097,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Barite,ElementaryFlow,Input,Elementary flows/Resource/in ground,5.407e-08,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Bauxite,ElementaryFlow,Input,Elementary flows/Resource/in ground,5.03654e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Calcium carbonate, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,0.000133152,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Chromium,ElementaryFlow,Input,Elementary flows/Resource/in ground,1.01948e-12,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Clay, bentonite, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,3.30581e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Clay, unspecified, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,2.80428e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Copper,ElementaryFlow,Input,Elementary flows/Resource/in ground,3.20128e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Dolomite, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,2.13396e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, from biomass",ElementaryFlow,Input,Elementary flows/Resource/biotic,0.127937150943396,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, from coal",ElementaryFlow,Input,Elementary flows/Resource/in ground,2.79316948661243,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, from coal, brown",ElementaryFlow,Input,Elementary flows/Resource/in ground,3.80119309009679e-05,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, from gas, natural",ElementaryFlow,Input,Elementary flows/Resource/in ground,27.4005661494546,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, from oil",ElementaryFlow,Input,Elementary flows/Resource/in ground,38.1498242050397,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, from peat",ElementaryFlow,Input,Elementary flows/Resource/unspecified,0.0149683027129338,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, from wood",ElementaryFlow,Input,Elementary flows/Resource/biotic,1.8080720886076e-05,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, primary, from geothermal",ElementaryFlow,Input,Elementary flows/Resource/in ground,0.027304412,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, primary, from solar energy",ElementaryFlow,Input,Elementary flows/Resource/in air,0.000104015,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, primary, from water power",ElementaryFlow,Input,Elementary flows/Resource/in water,0.583206802,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, primary, from waves",ElementaryFlow,Input,Elementary flows/Resource/in water,0.000354504,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Energy, primary, from wind power",ElementaryFlow,Input,Elementary flows/Resource/in air,0.015866336,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Feldspar, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,6.14948e-17,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Fluorspar,ElementaryFlow,Input,Elementary flows/Resource/in ground,3.16068e-07,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Granite, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,4.67376e-15,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Gypsum, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,3.30184e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Iron,ElementaryFlow,Input,Elementary flows/Resource/in ground,0.0001742868349,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Lead,ElementaryFlow,Input,Elementary flows/Resource/in ground,5.07078e-07,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Magnesium,ElementaryFlow,Input,Elementary flows/Resource/in ground,1.44244e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Manganese,ElementaryFlow,Input,Elementary flows/Resource/in ground,1.3142967e-07,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Mercury,ElementaryFlow,Input,Elementary flows/Resource/in ground,7.08392e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Metamorphous rock, graphite containing, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,1.108443e-08,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Nickel,ElementaryFlow,Input,Elementary flows/Resource/in ground,2.8907e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Nitrogen,ElementaryFlow,Input,Elementary flows/Resource/in air,0.169142999,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Olivine, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,1.63495e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Oxygen, in air",ElementaryFlow,Input,Elementary flows/Resource/in air,3.30032e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Phosphorus,ElementaryFlow,Input,Elementary flows/Resource/in ground,1.09129e-12,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Potassium chloride,ElementaryFlow,Input,Elementary flows/Resource/in ground,6.3055e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Sand, quartz, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,4.18666e-36,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Sand, unspecified, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,8.38023e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Slate, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,9.34766e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Sodium chloride,ElementaryFlow,Input,Elementary flows/Resource/in ground,0.000351091,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Sodium nitrate, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,4.32732e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Sulfur,ElementaryFlow,Input,Elementary flows/Resource/in ground,5.20224678358531e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Talc, in ground",ElementaryFlow,Input,Elementary flows/Resource/in ground,8.80436e-27,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Titanium,ElementaryFlow,Input,Elementary flows/Resource/in ground,6.249024e-34,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Uranium,ElementaryFlow,Input,Elementary flows/Resource/in ground,3.126717625,MJ
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Water,ElementaryFlow,Input,Elementary flows/Resource/in water,17.90459934,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Water, ground",ElementaryFlow,Input,Elementary flows/Resource/in water,0.095247903,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Water, river",ElementaryFlow,Input,Elementary flows/Resource/in water,0.001029558733,m3
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Water, salt, ocean",ElementaryFlow,Input,Elementary flows/Resource/in water,0.01135927061,m3
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Zinc,ElementaryFlow,Input,Elementary flows/Resource/in ground,1.51289e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",polyethylene high density granulate (PE-HD),ProductFlow,Output,Materials production/Plastics,1.0,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Overburden (deposited),ProductFlow,Output,Deposited goods/Stockpile goods,0.019796062,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Waste (unspecified),ProductFlow,Output,Deposited goods/Consumer waste,0.00098815,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Waste paper,ProductFlow,Output,Production residues in life cycle/Waste for recovery,5.91086e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","chemical waste, inert (unspecified)",WasteFlow,Output,Wastes/Production residues,0.000719724,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","chemical waste, toxic  (unspecified)",WasteFlow,Output,Wastes/Production residues,0.00203897,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",demolition waste (unspecified),WasteFlow,Output,Wastes/Construction waste,6.32474e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",industrial waste (unspecified),WasteFlow,Output,Wastes/Production residues,0.000855887,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",municipal waste (unspecified),WasteFlow,Output,Wastes/Production residues,-0.005462639,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",organic waste (unspecified),WasteFlow,Output,Wastes/Production residues,4.27113e-07,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",packaging waste (metal),WasteFlow,Output,Wastes/Production residues,7.907e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",packaging waste (plastic),WasteFlow,Output,Wastes/Production residues,1.04564e-12,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",tailings (unspecified),WasteFlow,Output,Wastes/Mining waste,6.20794e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Acidity, unspecified",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,3.6761e-17,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Acidity, unspecified",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.95847e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Aluminium,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,5.56979e-07,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Ammonia,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,2.16577e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Ammonia,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,3.10537e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Antimony,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.97622e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","AOX, Adsorbable Organic Halogen as Cl",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.05055e-12,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Arsenic,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.23355e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Arsenic,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.98433e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Benzene,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,2.63659e-18,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Benzene,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,5.58082e-22,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Benzene, ethyl-",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.54846e-19,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","BOD5, Biological Oxygen Demand",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,2.09056e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Bromate,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,5.55004e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Cadmium,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,5.26127e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Cadmium,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.10831e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Calcium,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,2.89094e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Carbon dioxide,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.566827855,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Carbon disulfide,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.48378e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Carbon monoxide,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,0.012362611,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Carbonate,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,2.88938e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Chlorate,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,9.93663e-08,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Chloride,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,0.000156559,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Chlorine,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,3.63812e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Chlorine,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.06242e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Chromium,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,5.61583e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Chromium,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.38532e-12,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","COD, Chemical Oxygen Demand",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,0.000190212,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Copper,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,2.25507e-12,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Copper,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.55203e-07,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Cyanide,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.65282e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Decane,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,5.98763e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Dinitrogen monoxide,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,7.91352e-13,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Dioxins, measured as 2,3,7,8-tetrachlorodibenzo-p-dioxin",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,3.16916e-32,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Dioxins, measured as 2,3,7,8-tetrachlorodibenzo-p-dioxin",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,9.8093e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Ethane, 1,2-dichloro-",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,2.53704e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Ethane, 1,2-dichloro-",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,5.05933e-13,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Ethene,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.6226e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Ethene, chloro-",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,5.0178e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Ethene, chloro-",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,9.24168e-12,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Fluoride,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.4226e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Fluorine,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.65046e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Hydrocarbons, unspecified",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,4.34939e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Hydrocyanic acid,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,4.88639e-19,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Hydrogen,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,4.13977e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Hydrogen chloride,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,6.17375e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Hydrogen fluoride,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.81165e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Hydrogen sulfide,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,5.84312e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Iron,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.6393e-08,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Lead,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.17403e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Lead,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.17304e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Manganese,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.5605e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Mercury,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,2.37667e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Mercury,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,2.19244e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Methane,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,0.014198356,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Methane, dichloro-, HCC-30",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,2.9605e-14,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Nickel,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.39663e-13,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Nickel,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,3.72409e-10,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Nitrate,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,2.24569e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Nitrogen,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.1057e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Nitrogen dioxide,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,0.003229993,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","NMVOC, non-methane volatile organic compounds, unspecified origin",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,0.00424243,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Oxygen, in air",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,6.28185e-24,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","PAH, polycyclic aromatic hydrocarbons",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.06717e-18,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Particulates, < 10 um",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,0.00064473787,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Particulates, < 10 um",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,7.11726e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Particulates, < 2.5 um",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,3.48753e-15,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","Particulates, > 10 um",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,0.000195342,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Phenol,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.86748e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Phosphate,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,2.2371905e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Potassium,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,6.76686e-07,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Propene,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.20193e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Selenium,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,7.91721e-26,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Silver,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,2.28604e-24,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Sodium,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,9.84043e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Strontium,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.05581e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Styrene,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,2.17617e-20,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Sulfate,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,0.000828510000001801,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Sulfur,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,5.6824e-13,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Sulfur dioxide,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,0.004076504,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Tin,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,7.48705e-11,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","TOC, Total Organic Carbon",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.10861e-05,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Toluene,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,4.41601e-19,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","VOC, volatile organic compounds",ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,0.000146377336011474,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant","VOC, volatile organic compounds, unspecified origin",ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,9.947877493e-06,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Xylene,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,2.04132e-19,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Zinc,ElementaryFlow,Output,Elementary flows/Emission to air/unspecified,1.2923e-09,kg
+"Polyethylene high density granulate (PE-HD), production mix, at plant",Zinc,ElementaryFlow,Output,Elementary flows/Emission to water/fresh water,1.3308e-07,kg
